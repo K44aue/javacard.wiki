@@ -1,4 +1,4 @@
-##CADERNO JS
+## CADERNO JS
 
 Tutorial 1- criando Olá Mundo
 *Passo 1: Primeiro criamos uma pagina html index.html
